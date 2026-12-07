@@ -1,0 +1,9 @@
+start: declaration*
+declaration: NAME "=" value ";"
+?value: NUMBER -> integer
+      | "<<" [value ("," value)*] ">>" -> array
+      | "^[" NAME "]" -> reference
+NAME: /[A-Z]+/
+NUMBER: /[1-9][0-9]*/
+%import common.WS
+%ignore WS
