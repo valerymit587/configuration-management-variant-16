@@ -1,0 +1,4 @@
+INTERVAL = 15
+SENSORS = [21, 22]
+SECTORS = [[21, 22], [31, 32]]
+SCHEDULE = [15, 30, 60]
